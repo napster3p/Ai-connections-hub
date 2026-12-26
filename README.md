@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://wordpress.org/plugins/buildbysuyog-ai-connections-hub/"><b>⬇️ Get the plugin</b></a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/b5O99l02AiI"><b>🎬 Watch the demo</b></a> &nbsp;·&nbsp;
   <a href="#-screenshots"><b>📸 Screenshots</b></a> &nbsp;·&nbsp;
   <a href="#-quick-start"><b>🚀 Quick start</b></a> &nbsp;·&nbsp;
   <a href="#-for-developers"><b>🧩 For developers</b></a>
@@ -21,6 +22,12 @@
 ---
 
 AI Connections Hub is a free WordPress plugin that works in both directions. AI agents can work on your content with only the access you give them, and your site can use AI services through your own API keys. Agents connect straight to your site, with no relay service in between.
+
+## 🎬 See it in action
+
+<a href="https://youtu.be/b5O99l02AiI"><img src=".github/images/demo-video.jpg" alt="Play the demo video on YouTube: AI drafts, you publish" width="100%"></a>
+
+One-click connect, Drafts only, and undoing a change an agent made. The video opens on YouTube, and its screens are simulated for clarity.
 
 ## ✨ What it does
 
