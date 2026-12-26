@@ -14,6 +14,8 @@ Connect AI services and AI agents to your site in one place, see which plugins t
 
 BuildbySuyog AI Connections Hub connects your WordPress site to AI in both directions: your site can use AI services, and AI agents can work on your content with only the access you give them.
 
+https://youtu.be/b5O99l02AiI
+
 * **Connect AI agents.** Claude, ChatGPT, Cursor, n8n, Zapier, Make and other tools connect over MCP, OpenAPI or REST. MCP apps such as Claude and ChatGPT connect in one click: you approve them in your dashboard.
 * **Choose the access.** Set View, Read or Write for each kind of content, separately for every connection.
 * **Drafts only.** Agents prepare the content and a person publishes it. On for new connections.
@@ -55,7 +57,7 @@ The agent can create drafts and edit drafts and pending items. It cannot publish
 
 = Can I undo what an agent changed? =
 
-Yes. AI Connections > Changes shows the old and new version of each item an agent edited, and an administrator can undo the edit unless the same fields were changed again later. History stays in your database for 90 days. You can change that, or turn it off, under Settings.
+Yes. AI Connections > Changes shows the old and new version of each item an agent edited, and an administrator can undo the edit unless the same fields were changed again later. History stays in your database for 90 days. Change that or turn it off under Settings.
 
 = Which AI tools can I connect? =
 
@@ -65,11 +67,11 @@ Yes. AI Connections > Changes shows the old and new version of each item an agen
 
 = Which AI services can my site use? =
 
-Those listed under External services below, your own Ollama server, or any OpenAI-compatible API.
+Those under External services below, your own Ollama server, or any OpenAI-compatible API.
 
 = Which plugins can agents work with? =
 
-WooCommerce, Yoast SEO, Rank Math, Advanced Custom Fields, Contact Form 7, WPForms, Elementor, The Events Calendar, LearnDash, Tutor LMS, LifterLMS, bbPress, MemberPress, GiveWP, Easy Digital Downloads. Other plugins' own post types are detected automatically. The Compatibility screen shows how far each one goes.
+WooCommerce, Yoast SEO, Rank Math, Advanced Custom Fields, Contact Form 7, WPForms, Elementor, The Events Calendar, LearnDash, Tutor LMS, LifterLMS, bbPress, MemberPress, GiveWP, Easy Digital Downloads. Other plugins' post types are detected automatically. The Compatibility screen shows how far each one goes.
 
 = Where are my API keys stored? =
 
@@ -93,7 +95,7 @@ Content written by agents is always filtered for unsafe HTML, and new tags or ca
 
 = My server removes the Authorization header. =
 
-Send the token in an `X-AICHUB-Token` header instead.
+Send the token in an `X-AICHUB-Token` header.
 
 = How do I use a connected AI service in my own code? =
 
