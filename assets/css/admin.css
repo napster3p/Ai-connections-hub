@@ -1,0 +1,56 @@
+.aichub-title { display: flex; align-items: center; gap: 8px; }
+.aichub-title .dashicons { font-size: 28px; width: 28px; height: 28px; color: #2271b1; }
+.aichub .nav-tab-wrapper { margin-bottom: 16px; }
+.aichub-intro { font-size: 14px; max-width: 760px; }
+.aichub-panel { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 4px 20px 16px; margin: 16px 0; max-width: 1100px; }
+.aichub-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; max-width: 1100px; }
+.aichub-card { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 16px 20px; text-decoration: none; color: #1d2327; }
+.aichub-card:hover, .aichub-card:focus { border-color: #2271b1; color: #1d2327; }
+.aichub-card__num { font-size: 32px; font-weight: 600; line-height: 1.2; }
+.aichub-card__label { font-size: 14px; }
+.aichub-card__link { color: #2271b1; margin-top: 8px; }
+.aichub-steps li { margin-bottom: 8px; font-size: 14px; }
+.aichub-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; line-height: 18px; white-space: nowrap; background: #f0f0f1; color: #50575e; border: 1px solid #dcdcde; }
+.aichub-badge--ok { background: #edfaef; color: #00450c; border-color: #68de7c; }
+.aichub-badge--warn { background: #fcf9e8; color: #614200; border-color: #f0c33c; }
+.aichub-badge--error { background: #fcf0f1; color: #8a2424; border-color: #f86368; }
+.aichub-badge--info { background: #f0f6fc; color: #0a4b78; border-color: #72aee6; }
+.aichub-badge--view { background: #f0f6fc; color: #0a4b78; border-color: #72aee6; }
+.aichub-badge--read { background: #f6f0fc; color: #4b1a7a; border-color: #b48ee0; }
+.aichub-badge--write { background: #fcf0ea; color: #7a2e0a; border-color: #e9a07a; }
+.aichub-services { max-width: 1100px; }
+.aichub-service { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; margin-bottom: 8px; }
+.aichub-service summary { cursor: pointer; padding: 12px 16px; display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.aichub-service summary:focus { outline: 2px solid #2271b1; outline-offset: -2px; }
+.aichub-service__name { font-weight: 600; min-width: 220px; }
+.aichub-service__body { padding: 0 16px 12px; border-top: 1px solid #f0f0f1; }
+.aichub-actions { display: flex; gap: 8px; align-items: center; }
+.aichub-test-result { font-style: italic; min-height: 1em; }
+.aichub-test-result.is-ok { color: #00450c; }
+.aichub-test-result.is-error { color: #8a2424; }
+.aichub-inline-form { display: inline; }
+.aichub-danger { color: #b32d2e !important; border-color: #b32d2e !important; }
+.aichub-row-actions { white-space: nowrap; }
+.aichub-table { max-width: 1100px; margin-top: 8px; }
+.aichub-table td, .aichub-table th { vertical-align: top; }
+.aichub-matrix { max-width: 900px; margin: 12px 0 20px; }
+.aichub-matrix caption { text-align: left; font-weight: 600; font-size: 14px; padding: 8px 0; }
+.aichub-matrix tbody th { font-weight: 400; }
+.aichub-matrix code { font-size: 11px; color: #646970; background: none; }
+.aichub-matrix__level { width: 90px; text-align: center !important; }
+.aichub-matrix input[type="radio"]:disabled { opacity: .3; }
+.aichub-quickset { margin: 8px 0; }
+.aichub-code { background: #f6f7f7; border: 1px solid #dcdcde; padding: 10px 12px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; margin: 0; flex: 1; }
+.aichub-copyrow { display: flex; gap: 8px; align-items: flex-start; }
+.aichub-token { font-size: 14px; }
+.aichub-setup { border-left: 4px solid #2271b1; }
+.aichub-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.aichub-chips li { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 6px 10px; margin: 0; }
+.aichub-reslist { margin: 0; }
+.aichub-reslist li { margin-bottom: 4px; }
+.aichub-empty { background: #fff; border: 1px dashed #c3c4c7; padding: 24px; text-align: center; max-width: 1100px; color: #50575e; }
+.aichub-spaced { margin-top: 12px; }
+.aichub-code code { background: none; padding: 0; margin: 0; font-size: 13px; }
+.aichub-warning { color: #b32d2e; }
+.aichub-change table.diff { margin-top: 8px; }
+.aichub-change .aichub-code { max-height: 420px; overflow-y: auto; }

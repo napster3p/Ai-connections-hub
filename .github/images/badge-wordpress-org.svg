@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="32" viewBox="0 0 256 32" role="img" aria-label="Free on: WordPress.org">
+  <clipPath id="r"><rect width="256" height="32" rx="6"/></clipPath>
+  <g clip-path="url(#r)"><path fill="#1D2230" d="M0 0h96v32H0z"/><path fill="#CD4A12" d="M96 0h160v32H96z"/></g>
+  <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="48" y="20" textLength="72">FREE ON</text>
+    <text x="176" y="20" textLength="136">WORDPRESS.ORG</text>
+  </g>
+</svg>
