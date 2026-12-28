@@ -1,10 +1,10 @@
-=== BuildbySuyog AI Connections Hub ===
+=== BuildbySuyog AI Connections Hub – Connect Claude & AI Agents with MCP ===
 Contributors: suyog
 Tags: ai, mcp, openai, claude, chatgpt
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,11 +31,10 @@ Agents work with content only. Each one acts as an Editor, Author or Contributor
 
 == Installation ==
 
-1. Upload the `buildbysuyog-ai-connections-hub` folder to `/wp-content/plugins/`, or install it from Plugins > Add New.
-2. Activate the plugin.
-3. Go to **AI Connections** in the admin menu.
-4. Under **AI services**, add the API keys of the services you use and click **Test connection**.
-5. Under **Agent access**, click **Add to Claude**, or paste the address shown there into your AI app. The app opens your site, where you choose its access and approve it. For tools that need a token, use **Add a connection with a token** instead.
+1. Install the plugin from Plugins > Add New and activate it.
+2. Go to **AI Connections** in the admin menu.
+3. Under **AI services**, add the API keys of the services you use and click **Test connection**.
+4. Under **Agent access**, click **Add to Claude**, or paste the address shown there into your AI app. The app opens your site, where you choose its access and approve it. For tools that need a token, use **Add a connection with a token** instead.
 
 == Frequently Asked Questions ==
 
@@ -134,13 +133,15 @@ The plugin also receives requests from AI agents you connect. When an administra
 
 == Changelog ==
 
+= 1.1.1 =
+* New plugin name, so it is easier to find. Nothing else changes.
+
 = 1.1 =
 * New: one-click connect. Claude, ChatGPT and other MCP apps connect without a token, after an administrator approves them.
 * New: Add to Claude and ChatGPT buttons.
 * New: Drafts only, so a person publishes.
 * New: change history with undo.
 * Fixed: REST requests counted more than once toward the rate limit.
-* Connections with a token keep working as before.
 
 = 1.0 =
 * First release.
